@@ -30,7 +30,7 @@ the text for step 6: <br/>
         {
             "name": "link 1",
             "service": "internet",
-            "https://lyna.ga/"
+            "link": "https://lyna.ga/"
         }
     ]
 }
