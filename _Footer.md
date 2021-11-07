@@ -1,1 +1,1 @@
-- Tai Studio © 2021 -
+<p align="center">- Tai Studio © 2021 -</p>
