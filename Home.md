@@ -15,6 +15,7 @@ step 11: go to [https://lyna.ga/](https://lyna.ga/) your page name <br/>
 
 <br/>
 the text for step 6: <br/>
+
 ```json
 {
     "name": "your page name",
